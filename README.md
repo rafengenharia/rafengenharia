@@ -12,6 +12,6 @@ About twenty years in the .NET ecosystem, building systems where mistakes are ex
 - [stripe-webhook-idempotent-dotnet](https://github.com/rafengenharia/stripe-webhook-idempotent-dotnet): a small idempotent Stripe webhook handler with a replay test.
 - Private project in development: AI-assisted customer service.
 
-More about me: https://rafengenharia.github.io/rafengenharia/
+More about me: https://rafeng-ui.github.io/portfolio/
 
 LinkedIn: https://www.linkedin.com/in/ricardo-alexandre-ferreira-9ba78839
