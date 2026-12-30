@@ -1,3 +1,5 @@
+![Ajudith: AI-assisted customer service, in development](banner.png)
+
 ### Ricardo Ferreira
 
 I build billing and backend systems in .NET: distributed systems, payments, and the SaaS plumbing that has to stay correct after the first week.
