@@ -4,7 +4,7 @@ Backend engineer in .NET, about twenty years of it. I build systems where mistak
 
 **What I am working on**
 
-- **Ajudith** (private, in development): an AI assistant on WhatsApp for small businesses. It answers customers, keeps the calendar and takes the messages a small team cannot keep up with. Not public yet.
+- [**Ajudith**](https://ajudith.com.br) (in development): the front desk a small business does not have. An AI assistant on WhatsApp that answers customers, keeps the calendar and takes the messages a small team cannot keep up with. Private for now.
 - [Stripe Billing Toolkit](https://github.com/rafengenharia/stripe-billing-toolkit): the billing layer of a .NET SaaS on Stripe. Idempotent webhooks, proration, customer portal, read models. 1,314 tests, 1,301 of them offline.
 - [stripe-webhook-idempotent-dotnet](https://github.com/rafengenharia/stripe-webhook-idempotent-dotnet): the free sample. Clone it, run `dotnet test`, and watch the replay test pass in about half a minute.
 
