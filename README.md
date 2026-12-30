@@ -1,4 +1,4 @@
-![Ajudith: AI-assisted customer service, in development](banner.png)
+![ajudith: AI-assisted customer service, in development](banner.png)
 
 ### Ricardo Ferreira
 
@@ -6,7 +6,7 @@ I build billing and backend systems in .NET: distributed systems, payments, and 
 
 **Selected engineering projects**
 
-- [**Ajudith**](https://ajudith.com.br) (in development): a WhatsApp AI assistant for small businesses. The front desk they do not have: it answers customers, keeps the calendar and takes the messages a small team cannot keep up with. Private for now.
+- [**ajudith**](https://ajudith.com.br) (in development): a WhatsApp AI assistant for small businesses. The front desk they do not have: it answers customers, keeps the calendar and takes the messages a small team cannot keep up with. Private for now.
 - [**Stripe Billing Toolkit**](https://github.com/rafengenharia/stripe-billing-toolkit): the billing layer of a .NET SaaS on Stripe. Idempotent webhooks, proration, customer portal, read models. 1,314 tests, 1,301 of them offline.
 - [**stripe-webhook-idempotent-dotnet**](https://github.com/rafengenharia/stripe-webhook-idempotent-dotnet): the free sample. Clone it, run `dotnet test`, and watch the replay test pass in about half a minute.
 
